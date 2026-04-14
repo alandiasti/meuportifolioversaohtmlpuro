@@ -1,0 +1,114 @@
+/* estilo global do site */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Corpo do site */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+
+/* Minha navbar*/
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #2a5298;
+}
+
+/* Logo */
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+/* Menu */
+nav a {
+    text-decoration: none;
+    color: white;
+    margin-left: 25px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+/* Hover */
+nav a:hover {
+    opacity: 0.7;
+}
+/* Seção Home Estilo da minha pagina inicial abaixo da navegação */
+.foto {
+    width: 250px;
+    height: 250px;
+    border-radius: 60%; /* deixa redonda */
+    object-fit:cover; /* ajusta a imagem */
+    margin-bottom: 20px;
+    border: 3px solid #2a5298; /* detalhe bonito */
+}
+#home {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+#home h1 {
+    font-size: 64px;
+    color: #205e82;
+}
+
+#home p {
+    max-width: 600px;
+    margin: 15px auto;
+    color: #555;
+    line-height: 1.8;
+    text-align: justify
+}
+/* Seção Áreas de Atuação */
+#areas {
+    padding: 20px 20px;
+    text-align: center;
+}
+
+#areas h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.lista {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.item {
+    background-color: #a7caf5;
+    padding: 15px 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+#texto-dinamico {
+    font-size: 20px;
+    color: #2a5298;
+    margin: 10px 0;
+    height: 24px;
+}
+footer {
+    background-color: #2a5298;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
